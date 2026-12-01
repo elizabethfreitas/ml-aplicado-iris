@@ -1,0 +1,24 @@
+{
+  "projeto": "Machine Learning Aplicado - Base Iris (Aulas 1 a 20)",
+  "instituicao": "CETAM - Técnico em Inteligência Artificial",
+  "seed": 42,
+  "divisao": "80% desenvolvimento (120 amostras) / 20% teste (30 amostras)",
+  "classificacao": {
+    "modelo": "Regressão Logística Multinomial com StandardScaler",
+    "acuracia_teste": 0.9333,
+    "recall_macro_teste": 0.9333,
+    "f1_macro_teste": 0.9333,
+    "recall_por_especie": {
+      "setosa": 1.0,
+      "versicolor": 0.9,
+      "virginica": 0.9
+    }
+  },
+  "regressao": {
+    "modelo": "Regressão Linear Múltipla com OneHotEncoder(drop='first')",
+    "alvo": "comp_petala (cm)",
+    "r2_teste": 0.9699,
+    "mae_teste_cm": 0.2309,
+    "rmse_teste_cm": 0.3038
+  }
+}
