@@ -84,7 +84,7 @@ projeto-iris-ml/
 ### Opção B — Executar Localmente (Terminal / VS Code)
 ```bash
 # 1. Clonar o repositório público
-git clone <>
+git clone <https://github.com/elizabethfreitas/ml-aplicado-iris>
 cd projeto-iris-ml
 
 # 2. Criar e ativar o ambiente virtual
