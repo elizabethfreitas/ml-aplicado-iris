@@ -1,0 +1,12 @@
+Questão 01 (célula 12, markdown): #Questão 01 - Letra A
+Link no notebook: #questao-01---letra-a
+Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+------------------------------------------------------------
+#Questão 01 - Letra A
+Letra i) Classificação - (Supervisionado) Categoria e especie (setosa, vercicolor e virginica)
+
+Letra ii) Regressão - (Supervisionado)tamanho de cada especie
+
+Letra iii) Agrupamento - (Não Supervisionado)sem previsão correta
+
+Letra iv)Redução de dimensionalidade - (não Supervisionado) - sem caracteristica com detalhamento

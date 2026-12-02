@@ -1,0 +1,8 @@
+Questão 01 (célula 13, markdown): # Questão 01 - Letra B
+Link no notebook: #questao-01---letra-b
+Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+------------------------------------------------------------
+# Questão 01 - Letra B
+Referente a tabela 1.5
+
+Não se pode concluir que a regra manual é melhor porque a comparação é injusta: a regra manual foi escrita olhando os gráficos da base inteira, inclusive a metade B, que é usada para conferir. Ela já "viu a prova", então o 0,960 é otimista (um vazamento sutil). A árvore aprendeu só com a metade A, então o 0,907 é honesto. Além disso, a diferença (0,053) equivale a apenas 4 flores em 75, pouco para afirmar que uma é melhor.

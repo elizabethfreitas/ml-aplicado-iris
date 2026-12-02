@@ -1,0 +1,9 @@
+Questão 02 (célula 27, markdown): #Questão 2: c)
+Link no notebook: #questao-2-c
+Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+------------------------------------------------------------
+#Questão 2: c)
+
+são permitidos no máximo 2 erros no total.
+
+são permitidos no máximo 1 erro por espécie, mantendo o limite de 2 erros no conjunto completo.

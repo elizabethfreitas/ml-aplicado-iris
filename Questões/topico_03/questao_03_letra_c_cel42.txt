@@ -1,0 +1,7 @@
+Questão 03 (célula 42, markdown): #Questão 3: c)
+Link no notebook: #questao-3-c
+Pasta de tabelas: ./Tabelas%281-10%29/topico_03
+------------------------------------------------------------
+#Questão 3: c)
+
+As 2 linhas diferentes (36 e 39) são dois registros digitados com erro na cópia do UCI, que o scikit-learn corrige (isso consta na documentação do UCI). O projeto usou o arquivo enviado, sem alterá-lo. A boa prática exige registrar a fonte, a versão dos dados e as diferenças/correções encontradas.

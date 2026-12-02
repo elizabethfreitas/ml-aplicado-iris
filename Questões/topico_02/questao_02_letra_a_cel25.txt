@@ -1,0 +1,6 @@
+Questão 02 (célula 25, markdown): # Questão 2: a)
+Link no notebook: #questao-2-a
+Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+------------------------------------------------------------
+# Questão 2: a)
+O modelo com codigo_etiqueta não serve porque apresenta vazamento de dados (data leakage). Essa variável é criada após a identificação da espécie pelo botânico, contendo informações diretamente relacionadas à variável-alvo.

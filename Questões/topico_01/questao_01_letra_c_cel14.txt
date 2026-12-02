@@ -1,0 +1,9 @@
+Questão 01 (célula 14, markdown): # Questão 01 Letra C
+Link no notebook: #questao-01-letra-c
+Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+------------------------------------------------------------
+# Questão 01 Letra C
+Menor de comprimeneto_petala e maior comprimento_petala
+*  Setosa 1.8 <= 2.70
+*  Versicolor 2.70 <= 4.95
+*  Virginica 5.3 > 4.95

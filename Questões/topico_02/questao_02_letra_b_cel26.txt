@@ -1,0 +1,17 @@
+Questão 02 (célula 26, markdown): #Questão 2: b)
+Link no notebook: #questao-2-b
+Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+------------------------------------------------------------
+#Questão 2: b)
+
+(A) larg_petala	:Não
+
+justificativa: É uma medida física da flor que pode ser obtida antes da identificação da espécie.
+
+(B) especie_confirmada_pelo_botanico:	Sim
+
+justificativa: Contém a própria resposta que o modelo de classificação deve prever, sendo obtida após a identificação da espécie.
+
+
+(C) comp_sepala: Não
+justificativa: É uma medida física disponível no momento da previsão e pode ser utilizada como variável de entrada.

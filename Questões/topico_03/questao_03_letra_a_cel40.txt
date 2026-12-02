@@ -1,0 +1,10 @@
+Questão 03 (célula 40, markdown): #Questão 3: a)
+Link no notebook: #questao-3-a
+Pasta de tabelas: ./Tabelas%281-10%29/topico_03
+------------------------------------------------------------
+#Questão 3: a)
+
+O comprimento da pétala,a media da versicolor é 2,80 cm (compromento) e 1,09 cm na largura, comparando essas diferenças com seus respectivos desvios, o comprimento apresenta maior separação em proporção a variabilidade dos dados.
+#Questão b)
+comp_petala e larg_petala têm correlação altíssima (0,96). Dentro de uma única espécie ela cai bastante,
+parte da correlação vem da DIFERENÇA ENTRE ESPÉCIES, e não da relação interna de cada uma. Correlação NÃO é causa.

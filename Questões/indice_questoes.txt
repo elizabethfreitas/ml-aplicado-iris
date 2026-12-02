@@ -1,0 +1,141 @@
+Total de questões encontradas: 28
+
+Questão 01 (célula 12, markdown): #Questão 01 - Letra A
+  Link no notebook: #questao-01---letra-a
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+  Arquivo TXT: ./questoes_txt_git/topico_01/questao_01_letra_a_cel12.txt
+
+Questão 01 (célula 13, markdown): # Questão 01 - Letra B
+  Link no notebook: #questao-01---letra-b
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+  Arquivo TXT: ./questoes_txt_git/topico_01/questao_01_letra_b_cel13.txt
+
+Questão 01 (célula 14, markdown): # Questão 01 Letra C
+  Link no notebook: #questao-01-letra-c
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+  Arquivo TXT: ./questoes_txt_git/topico_01/questao_01_letra_c_cel14.txt
+
+Questão 01 (célula 15, markdown): # Questão 01 - Letra D
+  Link no notebook: #questao-01---letra-d
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_01
+  Arquivo TXT: ./questoes_txt_git/topico_01/questao_01_letra_d_cel15.txt
+
+Questão 02 (célula 25, markdown): # Questão 2: a)
+  Link no notebook: #questao-2-a
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+  Arquivo TXT: ./questoes_txt_git/topico_02/questao_02_letra_a_cel25.txt
+
+Questão 02 (célula 26, markdown): #Questão 2: b)
+  Link no notebook: #questao-2-b
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+  Arquivo TXT: ./questoes_txt_git/topico_02/questao_02_letra_b_cel26.txt
+
+Questão 02 (célula 27, markdown): #Questão 2: c)
+  Link no notebook: #questao-2-c
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+  Arquivo TXT: ./questoes_txt_git/topico_02/questao_02_letra_c_cel27.txt
+
+Questão 02 (célula 28, markdown): #Questão 2: d)
+  Link no notebook: #questao-2-d
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_02
+  Arquivo TXT: ./questoes_txt_git/topico_02/questao_02_letra_d_cel28.txt
+
+Questão 03 (célula 40, markdown): #Questão 3: a)
+  Link no notebook: #questao-3-a
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_03
+  Arquivo TXT: ./questoes_txt_git/topico_03/questao_03_letra_a_cel40.txt
+
+Questão 03 (célula 42, markdown): #Questão 3: c)
+  Link no notebook: #questao-3-c
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_03
+  Arquivo TXT: ./questoes_txt_git/topico_03/questao_03_letra_c_cel42.txt
+
+Questão 03 (célula 43, markdown): #Questão 3: d)
+  Link no notebook: #questao-3-d
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_03
+  Arquivo TXT: ./questoes_txt_git/topico_03/questao_03_letra_d_cel43.txt
+
+Questão 04 (célula 53, markdown): # Questão 04
+  Link no notebook: #questao-04
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_04
+  Arquivo TXT: ./questoes_txt_git/topico_04/questao_04_parte_01_cel53.txt
+
+Questão 05 (célula 65, markdown): # Questão 05
+  Link no notebook: #questao-05
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_05
+  Arquivo TXT: ./questoes_txt_git/topico_05/questao_05_parte_01_cel65.txt
+
+Questão 06 (célula 73, markdown): # Questão 06
+  Link no notebook: #questao-06
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_06
+  Arquivo TXT: ./questoes_txt_git/topico_06/questao_06_parte_01_cel73.txt
+
+Questão 07 (célula 81, markdown): # Questão 07
+  Link no notebook: #questao-07
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_07
+  Arquivo TXT: ./questoes_txt_git/topico_07/questao_07_parte_01_cel81.txt
+
+Questão 08 (célula 89, markdown): # Questão 08
+  Link no notebook: #questao-08
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_08
+  Arquivo TXT: ./questoes_txt_git/topico_08/questao_08_parte_01_cel89.txt
+
+Questão 09 (célula 97, markdown): # Questão 09
+  Link no notebook: #questao-09
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_09
+  Arquivo TXT: ./questoes_txt_git/topico_09/questao_09_parte_01_cel97.txt
+
+Questão 10 (célula 104, markdown): # Questão 10
+  Link no notebook: #questao-10
+  Pasta de tabelas: ./Tabelas%281-10%29/topico_10
+  Arquivo TXT: ./questoes_txt_git/topico_10/questao_10_parte_01_cel104.txt
+
+Questão 11 (célula 114, markdown): # Questão 11
+  Link no notebook: #questao-11
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_11
+  Arquivo TXT: ./questoes_txt_git/topico_11/questao_11_parte_01_cel114.txt
+
+Questão 12 (célula 122, markdown): # Questão 12
+  Link no notebook: #questao-12
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_12
+  Arquivo TXT: ./questoes_txt_git/topico_12/questao_12_parte_01_cel122.txt
+
+Questão 13 (célula 136, markdown): # Questão 13
+  Link no notebook: #questao-13
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_13
+  Arquivo TXT: ./questoes_txt_git/topico_13/questao_13_parte_01_cel136.txt
+
+Questão 14 (célula 144, markdown): # Questão 14
+  Link no notebook: #questao-14
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_14
+  Arquivo TXT: ./questoes_txt_git/topico_14/questao_14_parte_01_cel144.txt
+
+Questão 15 (célula 152, markdown): # Questão 15
+  Link no notebook: #questao-15
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_15
+  Arquivo TXT: ./questoes_txt_git/topico_15/questao_15_parte_01_cel152.txt
+
+Questão 16 (célula 162, markdown): # Questão 16
+  Link no notebook: #questao-16
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_16
+  Arquivo TXT: ./questoes_txt_git/topico_16/questao_16_parte_01_cel162.txt
+
+Questão 17 (célula 172, markdown): # Questão 17
+  Link no notebook: #questao-17
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_17
+  Arquivo TXT: ./questoes_txt_git/topico_17/questao_17_parte_01_cel172.txt
+
+Questão 18 (célula 186, markdown): # Questão 18
+  Link no notebook: #questao-18
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_18
+  Arquivo TXT: ./questoes_txt_git/topico_18/questao_18_parte_01_cel186.txt
+
+Questão 19 (célula 196, markdown): # Questão 19
+  Link no notebook: #questao-19
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_19
+  Arquivo TXT: ./questoes_txt_git/topico_19/questao_19_parte_01_cel196.txt
+
+Questão 20 (célula 211, markdown): # Questão 20
+  Link no notebook: #questao-20
+  Pasta de tabelas: ./Tabelas%2811-20%29/topico_20
+  Arquivo TXT: ./questoes_txt_git/topico_20/questao_20_parte_01_cel211.txt
