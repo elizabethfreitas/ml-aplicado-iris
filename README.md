@@ -112,34 +112,34 @@ jupyter notebook
 - **Sobreposição entre classes:** *Iris versicolor* e *Iris virginica* apresentam sobreposição natural nas medidas, concentrando os erros nessa fronteira. Recomenda-se encaminhar predições com baixa confiança ($< 0,80$) para revisão de especialista.
 
 ---
-## 8 Navegação por Questões / Tópicos
+## Navegação por Questões / Tópicos
 
 ### Questões 1 a 3
-* [Tópico 01](./imagens_tabelas/topico_01)
-* [Tópico 02](./imagens_tabelas/topico_02)
-* [Tópico 03](./imagens_tabelas/topico_03)
+* [Tópico 01](./Tabelas%281-10%29/topico_01)
+* [Tópico 02](./Tabelas%281-10%29/topico_02)
+* [Tópico 03](./Tabelas%281-10%29/topico_03)
 
 ### Questões 4 e 5
-* [Tópico 04](./imagens_tabelas/topico_04)
-* [Tópico 05](./imagens_tabelas/topico_05)
+* [Tópico 04](./Tabelas%281-10%29/topico_04)
+* [Tópico 05](./Tabelas%281-10%29/topico_05)
 
 ### Questões 6 a 10
-* [Tópico 06](./imagens_tabelas/topico_06)
-* [Tópico 07](./imagens_tabelas/topico_07)
-* [Tópico 08](./imagens_tabelas/topico_08)
-* [Tópico 09](./imagens_tabelas/topico_09)
-* [Tópico 10](./imagens_tabelas/topico_10)
+* [Tópico 06](./Tabelas%281-10%29/topico_06)
+* [Tópico 07](./Tabelas%281-10%29/topico_07)
+* [Tópico 08](./Tabelas%281-10%29/topico_08)
+* [Tópico 09](./Tabelas%281-10%29/topico_09)
+* [Tópico 10](./Tabelas%281-10%29/topico_10)
 
 ### Questões 14 a 17
-* [Tópico 14](./imagens_tabelas/topico_14)
-* [Tópico 15](./imagens_tabelas/topico_15)
-* [Tópico 16](./imagens_tabelas/topico_16)
-* [Tópico 17](./imagens_tabelas/topico_17)
+* [Tópico 14](./Tabelas%2811-20%29/topico_14)
+* [Tópico 15](./Tabelas%2811-20%29/topico_15)
+* [Tópico 16](./Tabelas%2811-20%29/topico_16)
+* [Tópico 17](./Tabelas%2811-20%29/topico_17)
 
 ### Questões 18 a 20
-* [Tópico 18](./imagens_tabelas/topico_18)
-* [Tópico 19](./imagens_tabelas/topico_19)
-* [Tópico 20](./imagens_tabelas/topico_20)
+* [Tópico 18](./Tabelas%2811-20%29/topico_18)
+* [Tópico 19](./Tabelas%2811-20%29/topico_19)
+* [Tópico 20](./Tabelas%2811-20%29/topico_20)
 ## 9. Autoria
 
 - **Integrante 1:** ELIZABETH VASCONCELOS DE FREITAS
