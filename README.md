@@ -112,35 +112,36 @@ jupyter notebook
 - **Sobreposição entre classes:** *Iris versicolor* e *Iris virginica* apresentam sobreposição natural nas medidas, concentrando os erros nessa fronteira. Recomenda-se encaminhar predições com baixa confiança ($< 0,80$) para revisão de especialista.
 
 ---
-## Navegação por Questões / Tópicos
+## 8. Navegação por Questões / Tópicos
+
+- [Índice Geral das Questões (TXT)](./Quest%C3%B5es/indice_questoes.txt)
 
 ### Questões 1 a 3
-* [Tópico 01](./Tabelas%281-10%29/topico_01)
-* [Tópico 02](./Tabelas%281-10%29/topico_02)
-* [Tópico 03](./Tabelas%281-10%29/topico_03)
+- **Tópico 01:** [Tabelas](./Tabelas%281-10%29/topico_01) | [Questão em TXT](./Quest%C3%B5es/topico_01)
+- **Tópico 02:** [Tabelas](./Tabelas%281-10%29/topico_02) | [Questão em TXT](./Quest%C3%B5es/topico_02)
+- **Tópico 03:** [Tabelas](./Tabelas%281-10%29/topico_03) | [Questão em TXT](./Quest%C3%B5es/topico_03)
 
 ### Questões 4 e 5
-* [Tópico 04](./Tabelas%281-10%29/topico_04)
-* [Tópico 05](./Tabelas%281-10%29/topico_05)
+- **Tópico 04:** [Tabelas](./Tabelas%281-10%29/topico_04) | [Questão em TXT](./Quest%C3%B5es/topico_04)
+- **Tópico 05:** [Tabelas](./Tabelas%281-10%29/topico_05) | [Questão em TXT](./Quest%C3%B5es/topico_05)
 
 ### Questões 6 a 10
-* [Tópico 06](./Tabelas%281-10%29/topico_06)
-* [Tópico 07](./Tabelas%281-10%29/topico_07)
-* [Tópico 08](./Tabelas%281-10%29/topico_08)
-* [Tópico 09](./Tabelas%281-10%29/topico_09)
-* [Tópico 10](./Tabelas%281-10%29/topico_10)
+- **Tópico 06:** [Tabelas](./Tabelas%281-10%29/topico_06) | [Questão em TXT](./Quest%C3%B5es/topico_06)
+- **Tópico 07:** [Tabelas](./Tabelas%281-10%29/topico_07) | [Questão em TXT](./Quest%C3%B5es/topico_07)
+- **Tópico 08:** [Tabelas](./Tabelas%281-10%29/topico_08) | [Questão em TXT](./Quest%C3%B5es/topico_08)
+- **Tópico 09:** [Tabelas](./Tabelas%281-10%29/topico_09) | [Questão em TXT](./Quest%C3%B5es/topico_09)
+- **Tópico 10:** [Tabelas](./Tabelas%281-10%29/topico_10) | [Questão em TXT](./Quest%C3%B5es/topico_10)
 
 ### Questões 14 a 17
-* [Tópico 14](./Tabelas%2811-20%29/topico_14)
-* [Tópico 15](./Tabelas%2811-20%29/topico_15)
-* [Tópico 16](./Tabelas%2811-20%29/topico_16)
-* [Tópico 17](./Tabelas%2811-20%29/topico_17)
+- **Tópico 14:** [Tabelas](./Tabelas%2811-20%29/topico_14) | [Questão em TXT](./Quest%C3%B5es/topico_14)
+- **Tópico 15:** [Tabelas](./Tabelas%2811-20%29/topico_15) | [Questão em TXT](./Quest%C3%B5es/topico_15)
+- **Tópico 16:** [Tabelas](./Tabelas%2811-20%29/topico_16) | [Questão em TXT](./Quest%C3%B5es/topico_16)
+- **Tópico 17:** [Tabelas](./Tabelas%2811-20%29/topico_17) | [Questão em TXT](./Quest%C3%B5es/topico_17)
 
 ### Questões 18 a 20
-* [Tópico 18](./Tabelas%2811-20%29/topico_18)
-* [Tópico 19](./Tabelas%2811-20%29/topico_19)
-* [Tópico 20](./Tabelas%2811-20%29/topico_20)
-## 9. Autoria
+- **Tópico 18:** [Tabelas](./Tabelas%2811-20%29/topico_18) | [Questão em TXT](./Quest%C3%B5es/topico_18)
+- **Tópico 19:** [Tabelas](./Tabelas%2811-20%29/topico_19) | [Questão em TXT](./Quest%C3%B5es/topico_19)
+- **Tópico 20:** [Tabelas](./Tabelas%2811-20%29/topico_20) | [Questão em TXT](./Quest%C3%B5es/topico_20)
 
 - **Integrante 1:** ELIZABETH VASCONCELOS DE FREITAS
 - **Integrante 2:** MATHEUS ANVERES MOREIRA
