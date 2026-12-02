@@ -117,4 +117,5 @@ jupyter notebook
 
 - **Integrante 1:** ELIZABETH VASCONCELOS DE FREITAS
 - **Integrante 2:** MATHEUS ANVERES MOREIRA
+- **Integrante 2:** RISVANE SILVA DE SOUZA
 - **Componente:** Machine Learning Aplicado (60h) — Técnico em Inteligência Artificial (CETAM)
