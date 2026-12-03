@@ -161,7 +161,6 @@ jupyter notebook
 - **Sobreposição entre classes:** *Iris versicolor* e *Iris virginica* apresentam sobreposição natural nas medidas, concentrando os erros nessa fronteira. Recomenda-se encaminhar predições com baixa confiança ($< 0,80$) para revisão de especialista.
 
 ---
-## 8. Navegação por Questões / Tópicos
 
 ## 8. Navegação por Questões / Tópicos
 
@@ -202,6 +201,8 @@ jupyter notebook
 - **Tópico 18:** [Questão (TXT)](./Quest%C3%B5es/topico_18) | [Tabelas](./Tabelas%2811-20%29/topico_18) | [Gráficos](./Gr%C3%A1ficos/topico_18)
 - **Tópico 19:** [Questão (TXT)](./Quest%C3%B5es/topico_19) | [Tabelas](./Tabelas%2811-20%29/topico_19) | [Gráficos](./Gr%C3%A1ficos/topico_19)
 - **Tópico 20:** [Questão (TXT)](./Quest%C3%B5es/topico_20) | [Tabelas](./Tabelas%2811-20%29/topico_20) | [Gráficos](./Gr%C3%A1ficos/topico_20)
+
+  
 - **Integrante 1:** ELIZABETH VASCONCELOS DE FREITAS
 - **Integrante 2:** MATHEUS ANVERES MOREIRA
 - **Integrante 3:** IRISVANE SILVA DE SOUZA
