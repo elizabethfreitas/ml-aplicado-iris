@@ -33,21 +33,70 @@ Percorrer todas as etapas de um projeto de Ciência de Dados e Machine Learning 
 
 ```text
 projeto-iris-ml/
-├── .gitignore                        # Arquivos temporários e ambientes ignorados pelo Git
-├── README.md                         # Documentação completa do projeto
-├── requirements.txt                  # Dependências Python com versões mínimas
+├── Questões/
+│   ├── topico_01/
+│   ├── topico_02/
+│   ├── topico_03/
+│   ├── topico_04/
+│   ├── topico_05/
+│   ├── topico_06/
+│   ├── topico_07/
+│   ├── topico_08/
+│   ├── topico_09/
+│   ├── topico_10/
+│   ├── topico_11/
+│   ├── topico_12/
+│   ├── topico_13/
+│   ├── topico_14/
+│   ├── topico_15/
+│   ├── topico_16/
+│   ├── topico_17/
+│   ├── topico_18/
+│   ├── topico_19/
+│   ├── topico_20/
+│   └── indice_questoes.txt             # Índice consolidado das questões extraídas
+├── Tabelas(1-10)/
+│   ├── topico_01/
+│   ├── topico_02/
+│   ├── topico_03/
+│   ├── topico_04/
+│   ├── topico_05/
+│   ├── topico_06/
+│   ├── topico_07/
+│   ├── topico_08/
+│   ├── topico_09/
+│   └── topico_10/
+├── Tabelas(11-20)/
+│   ├── topico_11/
+│   ├── topico_12/
+│   ├── topico_13/
+│   ├── topico_14/
+│   ├── topico_15/
+│   ├── topico_16/
+│   ├── topico_17/
+│   ├── topico_18/
+│   ├── topico_19/
+│   └── topico_20/
+├── av03_aluno/
+│   └── av03_aluno/
+│       ├── README.md
+│       └── apresentacao_previa_README.md
 ├── data/
-│   └── iris.csv                      # Conjunto de dados utilizado (150 registros)
-├── notebooks/
-│   └── ML_Aplicado_Iris_resolvido.ipynb  # Notebook principal (Aulas 1 a 20)
+│   └── iris.csv                        # Conjunto de dados utilizado (150 registos)
 ├── models/
-│   ├── modelo_classificacao.joblib   # Pipeline final de classificação (Regressão Logística)
-│   └── modelo_regressao.joblib       # Pipeline final de regressão (Regressão Linear Múltipla)
+│   ├── modelo_classificacao.joblib      # Pipeline final de classificação (Regressão Logística)
+│   └── modelo_regressao.joblib         # Pipeline final de regressão (Regressão Linear Múltipla)
+├── notebooks/
+│   └── ML_Aplicado_Iris_resolvido.ipynb # Notebook principal (Aulas 1 a 20)
 ├── reports/
-│   └── metricas.json                 # Métricas consolidadas avaliadas no conjunto de teste
-└── src/
-    ├── __init__.py
-    └── predict.py                    # Script para carregar os modelos salvos e realizar previsões
+│   └── metricas.json                   # Métricas consolidadas avaliadas no conjunto de teste
+├── src/
+│   ├── __init__.py
+│   └── predict.py                      # Script para carregar os modelos salvos e realizar previsões
+├── .gitignore                          # Ficheiros temporários e ambientes ignorados pelo Git
+├── ML_Aplicado_Iris_resolvido.ipynb    # Notebook na raiz do repositório
+├── README.md                           # Documentação completa do projeto
+└── requirements.txt                    # Dependências Python com versões mínimas
 ```
 
 ---
