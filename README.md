@@ -163,35 +163,45 @@ jupyter notebook
 ---
 ## 8. Navegação por Questões / Tópicos
 
+## 8. Navegação por Questões / Tópicos
+
+- [Índice Geral das Questões (TXT)](./Quest%C3%B5es/indice_questoes.txt)
+
+## 8. Navegação por Questões / Tópicos
+
 - [Índice Geral das Questões (TXT)](./Quest%C3%B5es/indice_questoes.txt)
 
 ### Questões 1 a 3
-- **Tópico 01:** [Tabelas](./Tabelas%281-10%29/topico_01) | [Questão em TXT](./Quest%C3%B5es/topico_01)
-- **Tópico 02:** [Tabelas](./Tabelas%281-10%29/topico_02) | [Questão em TXT](./Quest%C3%B5es/topico_02)
-- **Tópico 03:** [Tabelas](./Tabelas%281-10%29/topico_03) | [Questão em TXT](./Quest%C3%B5es/topico_03)
+- **Tópico 01:** [Questão (TXT)](./Quest%C3%B5es/topico_01) | [Tabelas](./Tabelas%281-10%29/topico_01) | [Gráficos](./Gr%C3%A1ficos/topico_01)
+- **Tópico 02:** [Questão (TXT)](./Quest%C3%B5es/topico_02) | [Tabelas](./Tabelas%281-10%29/topico_02) | [Gráficos](./Gr%C3%A1ficos/topico_02)
+- **Tópico 03:** [Questão (TXT)](./Quest%C3%B5es/topico_03) | [Tabelas](./Tabelas%281-10%29/topico_03) | [Gráficos](./Gr%C3%A1ficos/topico_03)
 
 ### Questões 4 e 5
-- **Tópico 04:** [Tabelas](./Tabelas%281-10%29/topico_04) | [Questão em TXT](./Quest%C3%B5es/topico_04)
-- **Tópico 05:** [Tabelas](./Tabelas%281-10%29/topico_05) | [Questão em TXT](./Quest%C3%B5es/topico_05)
+- **Tópico 04:** [Questão (TXT)](./Quest%C3%B5es/topico_04) | [Tabelas](./Tabelas%281-10%29/topico_04) | [Gráficos](./Gr%C3%A1ficos/topico_04)
+- **Tópico 05:** [Questão (TXT)](./Quest%C3%B5es/topico_05) | [Tabelas](./Tabelas%281-10%29/topico_05) | [Gráficos](./Gr%C3%A1ficos/topico_05)
 
 ### Questões 6 a 10
-- **Tópico 06:** [Tabelas](./Tabelas%281-10%29/topico_06) | [Questão em TXT](./Quest%C3%B5es/topico_06)
-- **Tópico 07:** [Tabelas](./Tabelas%281-10%29/topico_07) | [Questão em TXT](./Quest%C3%B5es/topico_07)
-- **Tópico 08:** [Tabelas](./Tabelas%281-10%29/topico_08) | [Questão em TXT](./Quest%C3%B5es/topico_08)
-- **Tópico 09:** [Tabelas](./Tabelas%281-10%29/topico_09) | [Questão em TXT](./Quest%C3%B5es/topico_09)
-- **Tópico 10:** [Tabelas](./Tabelas%281-10%29/topico_10) | [Questão em TXT](./Quest%C3%B5es/topico_10)
+- **Tópico 06:** [Questão (TXT)](./Quest%C3%B5es/topico_06) | [Tabelas](./Tabelas%281-10%29/topico_06) | [Gráficos](./Gr%C3%A1ficos/topico_06)
+- **Tópico 07:** [Questão (TXT)](./Quest%C3%B5es/topico_07) | [Tabelas](./Tabelas%281-10%29/topico_07) | [Gráficos](./Gr%C3%A1ficos/topico_07)
+- **Tópico 08:** [Questão (TXT)](./Quest%C3%B5es/topico_08) | [Tabelas](./Tabelas%281-10%29/topico_08) | [Gráficos](./Gr%C3%A1ficos/topico_08)
+- **Tópico 09:** [Questão (TXT)](./Quest%C3%B5es/topico_09) | [Tabelas](./Tabelas%281-10%29/topico_09) | [Gráficos](./Gr%C3%A1ficos/topico_09)
+- **Tópico 10:** [Questão (TXT)](./Quest%C3%B5es/topico_10) | [Tabelas](./Tabelas%281-10%29/topico_10) | [Gráficos](./Gr%C3%A1ficos/topico_10)
+
+### Questões 11 a 13
+- **Tópico 11:** [Questão (TXT)](./Quest%C3%B5es/topico_11) | [Tabelas](./Tabelas%2811-20%29/topico_11) | [Gráficos](./Gr%C3%A1ficos/topico_11)
+- **Tópico 12:** [Questão (TXT)](./Quest%C3%B5es/topico_12) | [Tabelas](./Tabelas%2811-20%29/topico_12) | [Gráficos](./Gr%C3%A1ficos/topico_12)
+- **Tópico 13:** [Questão (TXT)](./Quest%C3%B5es/topico_13) | [Tabelas](./Tabelas%2811-20%29/topico_13) | [Gráficos](./Gr%C3%A1ficos/topico_13)
 
 ### Questões 14 a 17
-- **Tópico 14:** [Tabelas](./Tabelas%2811-20%29/topico_14) | [Questão em TXT](./Quest%C3%B5es/topico_14)
-- **Tópico 15:** [Tabelas](./Tabelas%2811-20%29/topico_15) | [Questão em TXT](./Quest%C3%B5es/topico_15)
-- **Tópico 16:** [Tabelas](./Tabelas%2811-20%29/topico_16) | [Questão em TXT](./Quest%C3%B5es/topico_16)
-- **Tópico 17:** [Tabelas](./Tabelas%2811-20%29/topico_17) | [Questão em TXT](./Quest%C3%B5es/topico_17)
+- **Tópico 14:** [Questão (TXT)](./Quest%C3%B5es/topico_14) | [Tabelas](./Tabelas%2811-20%29/topico_14) | [Gráficos](./Gr%C3%A1ficos/topico_14)
+- **Tópico 15:** [Questão (TXT)](./Quest%C3%B5es/topico_15) | [Tabelas](./Tabelas%2811-20%29/topico_15) | [Gráficos](./Gr%C3%A1ficos/topico_15)
+- **Tópico 16:** [Questão (TXT)](./Quest%C3%B5es/topico_16) | [Tabelas](./Tabelas%2811-20%29/topico_16) | [Gráficos](./Gr%C3%A1ficos/topico_16)
+- **Tópico 17:** [Questão (TXT)](./Quest%C3%B5es/topico_17) | [Tabelas](./Tabelas%2811-20%29/topico_17) | [Gráficos](./Gr%C3%A1ficos/topico_17)
 
 ### Questões 18 a 20
-- **Tópico 18:** [Tabelas](./Tabelas%2811-20%29/topico_18) | [Questão em TXT](./Quest%C3%B5es/topico_18)
-- **Tópico 19:** [Tabelas](./Tabelas%2811-20%29/topico_19) | [Questão em TXT](./Quest%C3%B5es/topico_19)
-- **Tópico 20:** [Tabelas](./Tabelas%2811-20%29/topico_20) | [Questão em TXT](./Quest%C3%B5es/topico_20)
-
+- **Tópico 18:** [Questão (TXT)](./Quest%C3%B5es/topico_18) | [Tabelas](./Tabelas%2811-20%29/topico_18) | [Gráficos](./Gr%C3%A1ficos/topico_18)
+- **Tópico 19:** [Questão (TXT)](./Quest%C3%B5es/topico_19) | [Tabelas](./Tabelas%2811-20%29/topico_19) | [Gráficos](./Gr%C3%A1ficos/topico_19)
+- **Tópico 20:** [Questão (TXT)](./Quest%C3%B5es/topico_20) | [Tabelas](./Tabelas%2811-20%29/topico_20) | [Gráficos](./Gr%C3%A1ficos/topico_20)
 - **Integrante 1:** ELIZABETH VASCONCELOS DE FREITAS
 - **Integrante 2:** MATHEUS ANVERES MOREIRA
 - **Integrante 2:** IRISVANE SILVA DE SOUZA
