@@ -162,9 +162,6 @@ jupyter notebook
 
 ---
 
-## 8. Navegação por Questões / Tópicos
-
-- [Índice Geral das Questões (TXT)](./Quest%C3%B5es/indice_questoes.txt)
 
 ## 8. Navegação por Questões / Tópicos
 
