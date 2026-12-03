@@ -204,5 +204,5 @@ jupyter notebook
 - **Tópico 20:** [Questão (TXT)](./Quest%C3%B5es/topico_20) | [Tabelas](./Tabelas%2811-20%29/topico_20) | [Gráficos](./Gr%C3%A1ficos/topico_20)
 - **Integrante 1:** ELIZABETH VASCONCELOS DE FREITAS
 - **Integrante 2:** MATHEUS ANVERES MOREIRA
-- **Integrante 2:** IRISVANE SILVA DE SOUZA
+- **Integrante 3:** IRISVANE SILVA DE SOUZA
 - **Componente:** Machine Learning Aplicado (60h) — Técnico em Inteligência Artificial (CETAM)
